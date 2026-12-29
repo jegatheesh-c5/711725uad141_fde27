@@ -1,18 +1,18 @@
 {
-  "app_version": "0.8.1",
+  "app_version": "0.8.2",
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T10:40:52Z",
+  "generated_at": "2026-12-29T13:54:55Z",
   "installation_id": "440c6523-19e5-4bce-99e5-c574a22c5230",
   "integrity_flags": [],
-  "log_head_hash": "2cc8d77cafd2a6d393ed26d5d4f38a727829f82343955c97cfc32a5d42384a60",
-  "log_head_seq": 5,
-  "previous_commit": "2bbe81d58b543c03e6d58d54e8a5427075b51ff4",
-  "previous_snapshot_hash": "485dd22ef99eb2d51dbac6ce8cd12268aa435eef45d69b95301a4192d12d673d",
+  "log_head_hash": "d0b0e3c42690af5ae201432e2d5d67d939480f79a64c1b880ef2b4efb1b5f840",
+  "log_head_seq": 6,
+  "previous_commit": "913a55d73c72562f307f2c9992bae39f68e08ac4",
+  "previous_snapshot_hash": "9bd9669cd4aa7a23a239122c1e3f9b8c7d361afedbbfdc44fd29e3c7b4c40f59",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "fff9962b-dbde-4882-a1e9-fc9b67d76acd",
+  "snapshot_id": "6dd9c716-df8d-4320-8696-8d53cf2b918e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -41,9 +41,12 @@
           },
           {
             "activity_id": "d1-fix-join",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "d1-fix-quotes",
@@ -139,7 +142,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d01-first-program"
@@ -2951,9 +2954,10 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 20
+    "xp_total": 25
   },
   "work_files": [
+    "work/d01-first-program/d1-fix-join.py.age",
     "work/d01-first-program/d1-print-heading.py.age"
   ]
 }
