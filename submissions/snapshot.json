@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-01T03:43:03Z",
+  "generated_at": "2027-01-02T00:23:31Z",
   "installation_id": "440c6523-19e5-4bce-99e5-c574a22c5230",
   "integrity_flags": [],
-  "log_head_hash": "fd6940d6aabfe9dc9a17f328119af6b35ff720decceb412f4cc778627973df77",
-  "log_head_seq": 97,
-  "previous_commit": "80cbe3bf559d39c4a033263ed7f642d1c7f68745",
-  "previous_snapshot_hash": "a4eca9526069dac22798d75a719e504179f9c6a4327e2c0af5673f2d8773848f",
+  "log_head_hash": "2fbbbdb6d23bf7a262c52b999ea4ef1269e4b0491ef6f7911dbc376bc1fc8ff0",
+  "log_head_seq": 98,
+  "previous_commit": "93b4579c82a0117c7e9e1520ba858ab9f2695659",
+  "previous_snapshot_hash": "3c2f91a195c56126eb9d418d3ea5a5633551089d98cacb665672bab9bde311d2",
   "sealed_count": 6,
   "sealed_head_sha256": "1fde3e0fbcf3bf8a678da78c1c26a08aae6c44d4db3b82f9406c15fcf3bad01e",
-  "snapshot_id": "050402f1-502c-4ca3-bd36-5251bc271691",
+  "snapshot_id": "1892841a-f6ed-4700-b5b4-1fed79d2fc79",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -614,9 +614,12 @@
         "activities": [
           {
             "activity_id": "d5-choose-shape",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d5-count-by-status",
@@ -715,7 +718,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d05-lists-and-git"
@@ -3087,7 +3090,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 255
+    "xp_total": 262
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
